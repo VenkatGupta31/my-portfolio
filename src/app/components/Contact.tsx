@@ -1,40 +1,8 @@
-'use client'
-
-import { useState } from 'react'
-import { FiMail, FiPhone, FiMapPin, FiLinkedin, FiGithub, FiSend, FiCheck } from 'react-icons/fi'
+import { FiMail, FiPhone, FiMapPin, FiLinkedin, FiGithub, FiDownload, FiCalendar } from 'react-icons/fi'
 import Section from './ui/Section'
 
 export default function Contact() {
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    subject: '',
-    message: ''
-  })
-  const [isSubmitting, setIsSubmitting] = useState(false)
-  const [isSubmitted, setIsSubmitted] = useState(false)
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault()
-    setIsSubmitting(true)
-    
-    // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 1000))
-    
-    setIsSubmitting(false)
-    setIsSubmitted(true)
-    setFormData({ name: '', email: '', subject: '', message: '' })
-    
-    // Reset success message after 3 seconds
-    setTimeout(() => setIsSubmitted(false), 3000)
-  }
-
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setFormData(prev => ({
-      ...prev,
-      [e.target.name]: e.target.value
-    }))
-  }
+  const meetingRequestHref = 'mailto:venky_leo31@outlook.com?subject=Request%20a%20meeting&body=Hi%20Venkat%2C%0A%0AI%27d%20like%20to%20schedule%20a%20conversation.%0A%0AA%20few%20times%20that%20work%20for%20me%3A%0A%0AMy%20time%20zone%3A%0A'
 
   const contactMethods = [
     {
@@ -126,110 +94,52 @@ export default function Contact() {
             </div>
           </div>
 
-          {/* Contact Form */}
+          {/* CV and meeting options */}
           <div className="glass-effect rounded-2xl p-6 md:p-8 shadow-lg">
-            <h3 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white mb-6">
-              Send a Message
-            </h3>
-            
-            {isSubmitted ? (
-              <div className="text-center py-8">
-                <div className="inline-flex items-center justify-center w-16 h-16 bg-green-100 dark:bg-green-900/30 rounded-full mb-4">
-                  <FiCheck className="w-8 h-8 text-green-600 dark:text-green-400" />
-                </div>
-                <h4 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">
-                  Message Sent!
-                </h4>
-                <p className="text-gray-600 dark:text-gray-300">
-                  Thank you for your message. I&apos;ll get back to you soon.
-                </p>
+            <div className="flex items-start gap-4">
+              <div className="p-3 rounded-xl bg-primary-100 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300">
+                <FiDownload className="w-6 h-6" />
               </div>
-            ) : (
-              <form onSubmit={handleSubmit} className="space-y-4 md:space-y-6">
-                <div className="grid sm:grid-cols-2 gap-4 md:gap-6">
-                  <div>
-                    <label htmlFor="name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                      Your Name
-                    </label>
-                    <input
-                      type="text"
-                      id="name"
-                      name="name"
-                      value={formData.name}
-                      onChange={handleChange}
-                      required
-                      className="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200"
-                      placeholder="Enter your name"
-                    />
-                  </div>
-                  <div>
-                    <label htmlFor="email" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                      Email Address
-                    </label>
-                    <input
-                      type="email"
-                      id="email"
-                      name="email"
-                      value={formData.email}
-                      onChange={handleChange}
-                      required
-                      className="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200"
-                      placeholder="your@email.com"
-                    />
-                  </div>
-                </div>
-                
-                <div>
-                  <label htmlFor="subject" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                    Subject
-                  </label>
-                  <input
-                    type="text"
-                    id="subject"
-                    name="subject"
-                    value={formData.subject}
-                    onChange={handleChange}
-                    required
-                    className="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200"
-                    placeholder="What's this about?"
-                  />
-                </div>
-                
-                <div>
-                  <label htmlFor="message" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                    Message
-                  </label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    value={formData.message}
-                    onChange={handleChange}
-                    required
-                    rows={5}
-                    className="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200 resize-vertical"
-                    placeholder="Tell me about your project or inquiry..."
-                  />
-                </div>
-                
-                <button
-                  type="submit"
-                  disabled={isSubmitting}
-                  className="w-full bg-primary-600 hover:bg-primary-700 disabled:bg-primary-400 text-white font-semibold py-3 px-6 rounded-lg transition-all duration-200 flex items-center justify-center gap-2 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 disabled:transform-none"
+              <div>
+                <h3 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white mb-3">
+                  Explore my experience
+                </h3>
+                <p className="text-gray-600 dark:text-gray-300 text-sm md:text-base leading-relaxed mb-5">
+                  Download my latest CV for a complete overview of my experience, skills, and career highlights.
+                </p>
+                <a
+                  href="/Gundla-Venkateshwarlu-Lead-Software-Engineer-CV.pdf"
+                  download="Gundla-Venkateshwarlu-Lead-Software-Engineer-CV.pdf"
+                  className="inline-flex items-center justify-center gap-2 bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3 px-5 rounded-lg transition-colors shadow-md"
                 >
-                  {isSubmitting ? (
-                    <>
-                      <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
-                      Sending...
-                    </>
-                  ) : (
-                    <>
-                      <FiSend className="w-4 h-4" />
-                      Send Message
-                    </>
-                  )}
-                </button>
-              </form>
-            )}
+                  <FiDownload className="w-4 h-4" />
+                  Download CV
+                </a>
+              </div>
+            </div>
+
+            <div className="border-t border-gray-200 dark:border-gray-700 my-8" />
+
+            <div className="flex items-start gap-4">
+              <div className="p-3 rounded-xl bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-300">
+                <FiCalendar className="w-6 h-6" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
+                  Let&apos;s find a time to talk
+                </h4>
+                <p className="text-gray-600 dark:text-gray-300 text-sm md:text-base leading-relaxed mb-5">
+                  Send a meeting request with a few times that work for you and your time zone. We&apos;ll confirm a slot by email.
+                </p>
+                <a
+                  href={meetingRequestHref}
+                  className="inline-flex items-center justify-center gap-2 border border-primary-600 text-primary-700 dark:text-primary-300 hover:bg-primary-50 dark:hover:bg-primary-900/20 font-semibold py-3 px-5 rounded-lg transition-colors"
+                >
+                  <FiMail className="w-4 h-4" />
+                  Request a meeting
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>

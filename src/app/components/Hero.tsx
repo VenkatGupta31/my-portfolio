@@ -7,17 +7,17 @@ export default function Hero() {
       <div className="max-w-4xl mx-auto text-center px-4">
         <div className="animate-slide-up">
           <div className="inline-block mb-4 md:mb-6">
-            <span className="bg-primary-100 dark:bg-primary-900/30 text-primary-800 dark:text-primary-200 px-3 py-1 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-medium">
-              Full Stack Web Developer
+            <span className="bg-primary-100 dark:bg-primary-900/30 text-primary-800 dark:text-primary-200 px-3 py-1 md:px-4 md:py-2 rounded-full text-sm md:text-base font-medium">
+              Lead Software Engineer | AI
             </span>
           </div>
           
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 md:mb-6 text-gray-900 dark:text-white leading-tight">
-            Gundla <span className="gradient-text block sm:inline">Venkateshwarlu</span>
+            Venkat <span className="gradient-text block sm:inline">Gupta</span>
           </h1>
           
           <p className="text-lg sm:text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-6 md:mb-8 leading-relaxed">
-            Crafting exceptional digital experiences with <span className="text-primary-600 dark:text-primary-400 font-semibold">9+ years</span> of expertise
+            I build AI-first digital experiences that make complex problems feel simple, backed by <span className="text-primary-600 dark:text-primary-400 font-semibold">15+ years</span> of full-stack engineering
           </p>
           
           <div className="flex flex-col sm:flex-row justify-center items-center gap-3 sm:gap-6 mb-6 md:mb-8 text-gray-700 dark:text-gray-300 text-sm sm:text-base">

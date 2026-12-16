@@ -13,24 +13,21 @@ export default function About() {
         
         <div className="glass-effect rounded-2xl p-8 md:p-12 shadow-lg">
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 leading-relaxed text-center">
-            Passionate <span className="text-primary-600 dark:text-primary-400 font-semibold">Full Stack Web Developer</span> with over 
-            9+ years of relevant experience, specializing in modern frontend ecosystems. Expert in agile methodologies 
-            and collaborating with cross-functional teams to deliver high-quality web applications. Seeking a challenging 
-            full-stack role to further enhance my skills and contribute to the success of innovative organizations.
+            I build <span className="text-primary-600 dark:text-primary-400 font-semibold">AI-first digital experiences</span> that make complex problems feel simple. With 15+ years of full-stack engineering experience, I bring together thoughtful product design, modern frontend systems, robust APIs, and data platforms to deliver reliable, intuitive software. I thrive in agile, cross-functional teams, guiding ideas from concept to impact. I also mentor colleagues and help build collaborative, supportive teams.
           </p>
           
           <div className="grid md:grid-cols-3 gap-6 mt-8 text-center">
             <div className="p-4">
-              <div className="text-3xl font-bold text-primary-600 dark:text-primary-400 mb-2">9+</div>
+              <div className="text-3xl font-bold text-primary-600 dark:text-primary-400 mb-2">15+</div>
               <div className="text-gray-600 dark:text-gray-400 font-medium">Years Experience</div>
             </div>
             <div className="p-4">
-              <div className="text-3xl font-bold text-primary-600 dark:text-primary-400 mb-2">20+</div>
+              <div className="text-3xl font-bold text-primary-600 dark:text-primary-400 mb-2">10+</div>
               <div className="text-gray-600 dark:text-gray-400 font-medium">Projects Completed</div>
             </div>
             <div className="p-4">
-              <div className="text-3xl font-bold text-primary-600 dark:text-primary-400 mb-2">5+</div>
-              <div className="text-gray-600 dark:text-gray-400 font-medium">Technologies</div>
+              <div className="text-3xl font-bold text-primary-600 dark:text-primary-400 mb-2">20+</div>
+              <div className="text-gray-600 dark:text-gray-400 font-medium">Skills &amp; Tools</div>
             </div>
           </div>
         </div>

@@ -5,19 +5,25 @@ export default function Skills() {
     {
       title: 'Frontend Technologies',
       icon: '⚡',
-      skills: ['JavaScript / TypeScript', 'HTML5', 'CSS / TailwindCSS', 'NextJs / ReactJs', 'Redux / Zustand', 'Jest / ReactTestingLibrary'],
+      skills: ['JavaScript / TypeScript', 'HTML5', 'CSS / Tailwind CSS', 'Next.js / React.js', 'Redux / Zustand', 'Jest / React Testing Library'],
       color: 'from-blue-500 to-cyan-500'
     },
     {
       title: 'Backend & Databases',
       icon: '🔧',
-      skills: ['NestJs: MVC Pattern', 'NodeJs / ExpressJs', 'REST API', 'PrismaORM', 'PostgreSQL / OpenSearch / GraphQL'],
+      skills: ['Node.js / Express.js / NestJS', 'C# / .NET Core', 'REST APIs / GraphQL', 'Prisma / TypeORM / Entity Framework', 'PostgreSQL / OpenSearch / MongoDB'],
       color: 'from-green-500 to-emerald-500'
     },
     {
-      title: 'Tools & Methodologies',
+      title: 'Cloud, Tools & Quality',
       icon: '🛠️',
-      skills: ['GitLab / Bitbucket', 'Jira', 'Agile', 'AWS', 'CI/CD', 'UI/UX Design'],
+      skills: ['GitLab / Bitbucket / GitHub', 'Jira / Azure DevOps', 'AWS', 'CI/CD', 'Third-party integrations', 'Functional / Automated Testing'],
+      color: 'from-purple-500 to-pink-500'
+    },
+    {
+      title: 'Leadership & AI Engineering',
+      icon: '🚀',
+      skills: ['Agile / Project Management', 'Team Leadership', 'Mentoring', 'Agentic Development', 'Claude / GitHub Copilot', 'Cursor / VS Code / Visual Studio'],
       color: 'from-purple-500 to-pink-500'
     }
   ]
@@ -31,7 +37,7 @@ export default function Skills() {
         <div className="w-24 h-1 bg-gradient-to-r from-primary-400 to-primary-600 mx-auto rounded-full"></div>
       </div>
 
-      <div className="grid lg:grid-cols-3 gap-8">
+      <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
         {skillCategories.map((category, index) => (
           <div 
             key={index} 

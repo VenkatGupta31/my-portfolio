@@ -36,8 +36,9 @@ export default function Header() {
           <a 
             href="#" 
             className="text-2xl font-bold gradient-text hover:scale-105 transition-transform duration-200"
+            title="Gundla Venkateshwarlu"
           >
-            Venkateshwarlu
+            GV
           </a>
           
           <div className="hidden md:flex items-center space-x-8">

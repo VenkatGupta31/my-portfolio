@@ -5,9 +5,9 @@ export default function Awards() {
   const awards = [
     {
       title: "Star Performer",
-      organization: "Pregin India Pvt Ltd",
+      organization: "Preqin India Pvt Ltd",
       year: "2022",
-      description: "For the outstanding contribution towards building the portfolio module in Pregin Pro. Recognized in Q2, 2022 for exceptional performance and innovation.",
+      description: "For the outstanding contribution towards building the portfolio module in Preqin Pro. Recognized in Q2, 2022 for exceptional performance and innovation.",
       achievement: "Successfully delivered the full portfolio module with Highcharts & React Table, enabling investors to analyze their portfolio and make better decisions.",
       icon: "⭐"
     },
@@ -98,7 +98,7 @@ export default function Awards() {
               Continuous Excellence
             </h3>
             <p className="text-gray-600 dark:text-gray-300 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
-              Throughout my 9+ year career, I&apos;ve consistently delivered high-quality solutions, 
+              Throughout my 15+ year career, I&apos;ve consistently delivered high-quality solutions,
               mentored team members, and contributed to successful project outcomes across 
               various organizations and technologies.
             </p>

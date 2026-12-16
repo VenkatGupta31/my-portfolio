@@ -4,36 +4,87 @@ import Section from './ui/Section'
 export default function Experience() {
   const experiences = [
     {
-      period: "Jun 2024 – Present",
+      period: "Oct 2025 – Present",
+      location: "Hyderabad",
+      title: "Lead Software Engineer",
+      company: "Provate Inc",
+      client: "Epiq Scripts",
+      product: "Epiq Connect (PMS Software)",
+      description: "Promoted from Senior Full Stack Engineer to Lead Software Engineer within three months. Lead and mentor a small team of junior reporting engineers while delivering full-stack capabilities for a healthcare pharmacy platform.",
+      achievements: [
+        "Launched Pill Vision, bringing AI-powered pill counting into dispensing with confidence safeguards and pharmacist-visible results.",
+        "Introduced feature toggles for controlled rollouts and production A/B testing.",
+        "Automated prescription refill scheduling and reminders for patients and clinic teams.",
+        "Enabled flexible bill-to-patient and bill-to-clinic payment journeys.",
+        "Built prescription cancellation with automated refunds and retry recovery.",
+        "Added multi-state DEA compliance checks to prescriber workflows.",
+        "Resolved 20+ on-demand production issues across pharmacy operations and order management."
+      ],
+      technologies: ["TypeScript", "React", "Next.js", "NestJS", "PostgreSQL", "React Query", "ONNX Runtime Web", "Feature Flags", "Jest", "Sentry"],
+      links: [{ url: "https://portal.epiqconnect.com", label: "Epiq Connect" }]
+    },
+    {
+      period: "Jun 2024 – Aug 2025",
       location: "Bengaluru, KA",
       title: "Senior Software Engineer",
       company: "PEI Group",
-      description: "Working on multi-tenant Next.js applications for alternative assets data platform",
+      description: "Built multi-tenant Next.js applications for alternative assets and the PEI Network membership platform.",
       achievements: [
-        "Created API endpoints to fetch and filter alternative assets data from OpenSearch",
-        "Implemented end-to-end login/register forms using react-hook-form and Zephr identity APIs",
-        "Developed on-demand editorial data display using headless WordPress and GraphQL API",
-        "Designed comprehensive onboarding wizard form using Shadcn components"
+        "Built APIs to search and filter alternative assets data with OpenSearch.",
+        "Delivered end-to-end login and registration flows using React Hook Form and Zephr identity APIs.",
+        "Synced PEI Network member data through Zephr webhooks and Next.js APIs.",
+        "Built member-directory search, filters, and connections with OpenSearch, NestJS, and TanStack Query.",
+        "Delivered on-demand editorial content through headless WordPress and GraphQL.",
+        "Designed an onboarding wizard with shadcn/ui components."
       ],
-      technologies: ["Next.js", "React", "OpenSearch", "GraphQL", "NestJS"],
+      technologies: ["Next.js", "React", "OpenSearch", "GraphQL", "NestJS", "Zephr", "TanStack Query", "React Hook Form", "shadcn/ui", "Headless WordPress"],
       links: [
         { url: "https://www.peredeals.com", label: "PERE Deals" },
-        { url: "https://www.infrastructureinvestordeals.com", label: "Infrastructure Investor" }
+        { url: "https://www.infrastructureinvestordeals.com", label: "Infrastructure Investor" },
+        { url: "https://www.peimembership.com/discover", label: "PEI Network" }
       ]
     },
     {
       period: "Jan 2019 – May 2024",
       location: "Bengaluru, KA",
       title: "Senior Engineer II - Frontend",
-      company: "Pregin India Pvt Ltd",
-      description: "Enterprise data platform and analytics tool development",
+      company: "Preqin India Pvt Ltd",
+      description: "Developed Preqin Pro, an enterprise data and analytics platform, and CURA, a CMS application.",
       achievements: [
-        "Created full portfolio module with Highcharts & React Table for investor analysis",
-        "Developed scalable reusable components for advanced search and dashboard features",
-        "Built micro-frontend application from scratch and integrated into main platform",
-        "Enhanced UI performance through code splitting and caching implementation"
+        "Built Preqin Pro’s portfolio analysis module with Highcharts and React Table.",
+        "Created reusable components for advanced search and dashboard quick-look features.",
+        "Built a micro-frontend from scratch and integrated it into the CURA platform.",
+        "Improved UI performance with code splitting, reduced event-loop delays, and caching.",
+        "Contributed to code reviews and helped teammates resolve technical issues."
       ],
       technologies: ["React", "TypeScript", "Micro-frontends", "Highcharts"],
+      links: []
+    },
+    {
+      period: "Jul 2017 – Dec 2018",
+      location: "Hyderabad, TG",
+      title: "Software Consultant",
+      company: "Hexagon (HCCI)",
+      description: "Built SEM (Smart Engineering Manager), a schema design and administration product with a React-Redux single-page client.",
+      achievements: [
+        "Joined the core team at the product’s inception, shaping reusable components, helper libraries, and application configuration.",
+        "Implemented OAuth 2.0 authentication and application-wide internationalization with react-intl.",
+        "Built UI components and large-data search and filtering workflows with UxtGrid.",
+        "Contributed to unit and integration testing, sprint planning, and stakeholder reviews."
+      ],
+      technologies: ["React", "Redux", "OAuth 2.0", "react-intl", "UxtGrid", "Unit & Integration Testing"],
+      links: []
+    },
+    {
+      period: "Jul 2011 – Jun 2017",
+      location: "Hyderabad, TG",
+      title: "Senior Software Analyst",
+      company: "Intergraph Consulting Pvt Ltd",
+      description: "Specialized in automated functional testing for enterprise applications.",
+      achievements: [
+        "Built and maintained automated functional test workflows using QTP, CUIT, and UI Automation (UIA)."
+      ],
+      technologies: ["QTP", "CUIT", "UI Automation"],
       links: []
     }
   ]
@@ -68,14 +119,21 @@ export default function Experience() {
                         <FiCalendar className="w-3 h-3 sm:w-4 sm:h-4" />
                         {exp.period}
                       </span>
-                      <span className="flex items-center gap-1">
-                        <FiMapPin className="w-3 h-3 sm:w-4 sm:h-4" />
-                        {exp.location}
-                      </span>
+                      {exp.location && (
+                        <span className="flex items-center gap-1">
+                          <FiMapPin className="w-3 h-3 sm:w-4 sm:h-4" />
+                          {exp.location}
+                        </span>
+                      )}
                     </div>
                     <div className="text-lg font-semibold text-primary-600 dark:text-primary-400">
                       {exp.company}
                     </div>
+                    {"client" in exp && (
+                      <div className="text-sm text-gray-600 dark:text-gray-400 mt-1">
+                        Client: {exp.client}{"product" in exp && ` · Product: ${exp.product}`}
+                      </div>
+                    )}
                   </div>
                 </div>
 
