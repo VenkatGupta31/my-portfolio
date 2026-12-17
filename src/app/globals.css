@@ -2,8 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-
 :root {
   --foreground: 222 47% 11%;
   --background: 0 0% 100%;
@@ -29,7 +27,7 @@ html {
 }
 
 body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
   color: rgb(var(--foreground));
   background: rgb(var(--background));
   transition: color 0.3s ease, background-color 0.3s ease;
