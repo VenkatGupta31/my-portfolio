@@ -1,0 +1,796 @@
+[
+  {
+    "category": "Profile and career",
+    "section": "#about",
+    "linkLabel": "View profile",
+    "items": [
+      {
+        "question": "What projects are featured in Venkat's portfolio?",
+        "answer": "The featured projects are Pill Vision for AI pill counting, Epiq Connect for pharmacy workflows, and PEI Network for enterprise member discovery.",
+        "aliases": ["featured projects", "project portfolio", "main projects", "what has venkat built"]
+      },
+      {
+        "question": "Who is Venkat?",
+        "answer": "Gundla Venkateshwarlu is a Lead Software Engineer with 15+ years of full stack engineering experience. He builds AI first digital experiences, APIs and data platforms, and mentors engineers.",
+        "aliases": [
+          "tell me about venkat",
+          "introduce venkat",
+          "who is venkat gupta"
+        ]
+      },
+      {
+        "question": "What is Venkat's current role?",
+        "answer": "Venkat is a Lead Software Engineer at Provate Inc, working on Epiq Connect for client Epiq Scripts.",
+        "aliases": [
+          "current designation",
+          "where does venkat work now",
+          "current employer",
+          "current job"
+        ]
+      },
+      {
+        "question": "How much experience does Venkat have?",
+        "answer": "Venkat has 15+ years of experience. He started his career on 25 July 2011.",
+        "aliases": [
+          "total years experience",
+          "how long has venkat worked",
+          "years of experience"
+        ]
+      },
+      {
+        "question": "When did Venkat start his career?",
+        "answer": "Venkat started his career on 25 July 2011 at Intergraph Consulting Pvt Ltd.",
+        "aliases": [
+          "career start date",
+          "first job date",
+          "when did he start working"
+        ]
+      },
+      {
+        "question": "Where is Venkat based?",
+        "answer": "Venkat is based in Hyderabad, India.",
+        "aliases": [
+          "location city",
+          "where does venkat live",
+          "current location"
+        ]
+      },
+      {
+        "question": "What kind of engineer is Venkat?",
+        "answer": "Venkat is a lead engineer with experience across frontend architecture, backend APIs, data platforms, AI integration and team mentoring.",
+        "aliases": [
+          "engineering focus",
+          "specialization",
+          "professional focus"
+        ]
+      },
+      {
+        "question": "What is Venkat's professional background?",
+        "answer": "Venkat began in automated functional testing at Intergraph, moved into software consulting at Hexagon, frontend engineering at Preqin, enterprise platforms at PEI Group, and engineering leadership at Provate.",
+        "aliases": [
+          "career history",
+          "career journey",
+          "previous employers",
+          "work history"
+        ]
+      },
+      {
+        "question": "How did Venkat become a lead engineer?",
+        "answer": "Venkat joined Provate as a Senior Full Stack Engineer in October 2025 and was promoted to Lead Software Engineer within three months.",
+        "aliases": [
+          "promotion timeline",
+          "when was venkat promoted",
+          "senior full stack promotion"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Education",
+    "section": "#education",
+    "linkLabel": "View education",
+    "items": [
+      {
+        "question": "What is Venkat's educational background?",
+        "answer": "Venkat completed an M.Tech. in Software Systems at BITS Pilani in 2016, a B.Tech. in Electronics & Instrumentation Engineering at CVR College of Engineering in 2011, and intermediate studies at Narayana Jr College in 2007.",
+        "aliases": ["education qualifications", "academic background", "list degrees", "where did venkat study"]
+      },
+      {
+        "question": "When did Venkat graduate?",
+        "answer": "Venkat completed his B.Tech. in Electronics & Instrumentation Engineering at CVR College of Engineering in May 2011. He completed his M.Tech. in Software Systems at BITS Pilani in December 2016.",
+        "aliases": [
+          "graduation year",
+          "when did venkat finish graduation",
+          "graduation date",
+          "when did he finish college",
+          "when did venkat pass out from college"
+        ]
+      },
+      {
+        "question": "What is Venkat's highest qualification?",
+        "answer": "His highest listed qualification is an M.Tech. in Software Systems from BITS Pilani, completed in December 2016.",
+        "aliases": [
+          "highest degree",
+          "highest education",
+          "postgraduate qualification"
+        ]
+      },
+      {
+        "question": "When did Venkat complete his M.Tech?",
+        "answer": "Venkat completed his M.Tech. in Software Systems at BITS Pilani in December 2016. He studied there from December 2014 to December 2016.",
+        "aliases": [
+          "masters graduation year",
+          "mtech completion date",
+          "bits pilani degree",
+          "where did he do his masters",
+          "where did venkat study mtech"
+        ]
+      },
+      {
+        "question": "What was Venkat's M.Tech CGPA?",
+        "answer": "Venkat's M.Tech. CGPA at BITS Pilani was 8.4/10.",
+        "aliases": [
+          "masters score",
+          "bits cgpa",
+          "mtech grades"
+        ]
+      },
+      {
+        "question": "What did Venkat study in his M.Tech?",
+        "answer": "His listed courses include object oriented programming, data structures and algorithms, RDBMS, operating systems, Android programming, data warehousing, data mining and information retrieval.",
+        "aliases": [
+          "masters subjects",
+          "bits courses",
+          "mtech coursework"
+        ]
+      },
+      {
+        "question": "When did Venkat complete his B.Tech?",
+        "answer": "Venkat completed his B.Tech. in Electronics & Instrumentation Engineering at CVR College of Engineering in May 2011, after studying there from July 2007.",
+        "aliases": [
+          "btech graduation year",
+          "bachelor completion date",
+          "undergraduate degree date"
+        ]
+      },
+      {
+        "question": "What was Venkat's B.Tech score?",
+        "answer": "Venkat's B.Tech. aggregate at CVR College of Engineering was 71.89%.",
+        "aliases": [
+          "btech percentage",
+          "bachelor marks",
+          "cvr aggregate"
+        ]
+      },
+      {
+        "question": "What was Venkat's undergraduate branch?",
+        "answer": "He studied Electronics & Instrumentation Engineering at CVR College of Engineering in Hyderabad.",
+        "aliases": [
+          "btech specialization",
+          "bachelor subject",
+          "undergraduate branch"
+        ]
+      },
+      {
+        "question": "Where did Venkat study intermediate?",
+        "answer": "Venkat studied Mathematics, Physics and Chemistry at Narayana Jr College in Hyderabad from July 2005 to March 2007. His aggregate was 94.30%.",
+        "aliases": [
+          "intermediate college",
+          "intermediate marks",
+          "narayana college"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Provate and Epiq Scripts",
+    "section": "#experience",
+    "linkLabel": "View experience",
+    "items": [
+      {
+        "question": "What did Venkat build at Epiq Scripts?",
+        "answer": "For Epiq Scripts, Venkat launched Pill Vision, introduced feature toggles, automated refill reminders and billing workflows, built cancellation and refund recovery, and added prescriber compliance checks.",
+        "aliases": ["epiq projects", "epiq contributions", "what did he deliver at epiq", "epiq achievements", "his work on epiq", "epiq work"]
+      },
+      {
+        "question": "What does Venkat do at Provate?",
+        "answer": "As Lead Software Engineer at Provate, Venkat leads and mentors a small team of junior engineers while delivering full stack capabilities for Epiq Connect, a healthcare pharmacy platform.",
+        "aliases": [
+          "private company role",
+          "provate responsibilities",
+          "lead responsibilities",
+          "what did he do at provate"
+        ]
+      },
+      {
+        "question": "Who is Venkat's client at Provate?",
+        "answer": "His client is Epiq Scripts. The product is Epiq Connect, a pharmacy management system.",
+        "aliases": [
+          "client name",
+          "epiq client product",
+          "who does he consult for"
+        ]
+      },
+      {
+        "question": "When did Venkat join Provate?",
+        "answer": "Venkat joined Provate in October 2025 as a Senior Full Stack Engineer and was promoted within three months.",
+        "aliases": [
+          "provate start date",
+          "joined private company",
+          "when did he join provate"
+        ]
+      },
+      {
+        "question": "What is Pill Vision?",
+        "answer": "Pill Vision brings AI powered pill counting into the dispensing workflow, with confidence safeguards and results visible to pharmacists.",
+        "aliases": [
+          "describe pill vision",
+          "pill counting ai",
+          "what ai healthcare project"
+        ]
+      },
+      {
+        "question": "What did Venkat deliver for Pill Vision?",
+        "answer": "Venkat launched Pill Vision, integrating AI powered pill counting into dispensing with confidence safeguards and pharmacist visible results. ONNX Runtime Web is among the technologies listed for his Epiq work.",
+        "aliases": [
+          "pill vision contribution",
+          "pill vision technology",
+          "onnx pill counting"
+        ]
+      },
+      {
+        "question": "How did Venkat use feature toggles?",
+        "answer": "He introduced feature toggles to manage functionality and support A/B testing directly in production.",
+        "aliases": [
+          "feature flags",
+          "ab testing",
+          "production rollout"
+        ]
+      },
+      {
+        "question": "What refill features did Venkat build?",
+        "answer": "He automated prescription refill scheduling and reminders for patients and clinic teams. The work includes clinic settings, scheduled delivery and feature controls.",
+        "aliases": [
+          "refill reminders",
+          "refill scheduling",
+          "clinic reminder service"
+        ]
+      },
+      {
+        "question": "What payment workflows did Venkat deliver?",
+        "answer": "He enabled flexible bill to patient and bill to clinic payment journeys for the pharmacy platform.",
+        "aliases": [
+          "billing payments",
+          "bill to clinic",
+          "bill to patient"
+        ]
+      },
+      {
+        "question": "How did Venkat handle prescription cancellations?",
+        "answer": "He built prescription cancellation with automated refunds and retry recovery.",
+        "aliases": [
+          "refund retry",
+          "cancellation workflow",
+          "automated refunds"
+        ]
+      },
+      {
+        "question": "What compliance work did Venkat do?",
+        "answer": "He added multi state DEA compliance checks to prescriber workflows.",
+        "aliases": [
+          "dea checks",
+          "prescriber compliance",
+          "multi state regulations"
+        ]
+      },
+      {
+        "question": "How did Venkat contribute to production support?",
+        "answer": "He resolved 20+ on demand production issues across pharmacy operations and order management.",
+        "aliases": [
+          "production incidents",
+          "bug fixes",
+          "production issues count"
+        ]
+      },
+      {
+        "question": "What technologies did Venkat use at Epiq?",
+        "answer": "The portfolio lists TypeScript, React, Next.js, NestJS, PostgreSQL, React Query, ONNX Runtime Web, feature flags, Jest and Sentry for Epiq Connect.",
+        "aliases": [
+          "epiq tech stack",
+          "pharmacy platform technologies"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "PEI Group",
+    "section": "#experience",
+    "linkLabel": "View experience",
+    "items": [
+      {
+        "question": "When did Venkat work at PEI Group?",
+        "answer": "Venkat was a Senior Software Engineer at PEI Group in Bengaluru from June 2024 to August 2025.",
+        "aliases": [
+          "pei employment dates",
+          "pei tenure",
+          "pei role",
+          "when did he join pei",
+          "when did he leave pei"
+        ]
+      },
+      {
+        "question": "What did Venkat build at PEI Group?",
+        "answer": "He worked on multi tenant Next.js applications for alternative assets and PEI Network, including search APIs, identity flows, editorial content and member discovery.",
+        "aliases": [
+          "pei responsibilities",
+          "pei projects",
+          "what did he do at pei"
+        ]
+      },
+      {
+        "question": "How did Venkat use OpenSearch at PEI?",
+        "answer": "He built API endpoints to fetch and filter alternative assets data from OpenSearch and helped implement member directory search and filters.",
+        "aliases": [
+          "alternative assets search",
+          "pei opensearch endpoints"
+        ]
+      },
+      {
+        "question": "What did Venkat do for PEI authentication?",
+        "answer": "He implemented end to end login and registration forms with React Hook Form and Zephr identity APIs.",
+        "aliases": [
+          "zephr login",
+          "registration forms",
+          "identity integration"
+        ]
+      },
+      {
+        "question": "How did Venkat integrate editorial content at PEI?",
+        "answer": "He displayed on demand editorial content using headless WordPress and a GraphQL API.",
+        "aliases": [
+          "wordpress graphql",
+          "editorial content integration"
+        ]
+      },
+      {
+        "question": "What is PEI Network?",
+        "answer": "PEI Network is a Next.js membership application. Venkat worked on member data sync, onboarding, directory search, filters and connections.",
+        "aliases": [
+          "pei network overview",
+          "membership platform"
+        ]
+      },
+      {
+        "question": "How did Venkat synchronize PEI Network members?",
+        "answer": "He implemented member data synchronization between systems using Zephr webhooks and a Next.js API.",
+        "aliases": [
+          "member data sync",
+          "zephr webhooks"
+        ]
+      },
+      {
+        "question": "What did Venkat build for PEI onboarding?",
+        "answer": "He designed a comprehensive onboarding wizard form using shadcn components.",
+        "aliases": [
+          "onboarding wizard",
+          "shadcn form"
+        ]
+      },
+      {
+        "question": "How did Venkat implement the PEI member directory?",
+        "answer": "He worked on search, filters and member connections using OpenSearch, NestJS APIs and TanStack Query for infinite scrolling and connection mutations.",
+        "aliases": [
+          "member directory technology",
+          "infinite scroll",
+          "connection mutations"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Preqin",
+    "section": "#experience",
+    "linkLabel": "View experience",
+    "items": [
+      {
+        "question": "What did Venkat do at Preqin?",
+        "answer": "At Preqin, Venkat built portfolio analytics and reusable search and dashboard components for Preqin Pro, and created a micro frontend for the CURA CMS.",
+        "aliases": ["preqin responsibilities", "preqin contributions", "what did he build at preqin"]
+      },
+      {
+        "question": "When did Venkat work at Preqin?",
+        "answer": "He was Senior Engineer II, Frontend, at Preqin India in Bengaluru from January 2019 to May 2024.",
+        "aliases": [
+          "preqin dates",
+          "preqin tenure",
+          "preqin designation"
+        ]
+      },
+      {
+        "question": "What is Preqin Pro?",
+        "answer": "Preqin Pro is an enterprise data and analytics platform. Venkat created portfolio analysis features and reusable components for advanced search and dashboard quick look.",
+        "aliases": [
+          "preqin pro overview",
+          "portfolio analytics platform"
+        ]
+      },
+      {
+        "question": "What did Venkat build for portfolio analysis?",
+        "answer": "He created the full portfolio module using Highcharts and React Table, helping investors analyze their portfolios.",
+        "aliases": [
+          "highcharts portfolio",
+          "react table module",
+          "portfolio contribution"
+        ]
+      },
+      {
+        "question": "What reusable components did Venkat build at Preqin?",
+        "answer": "He created scalable reusable components for advanced search and dashboard quick look features used by fund managers in Preqin Pro.",
+        "aliases": [
+          "preqin reusable components",
+          "dashboard quick look",
+          "advanced search"
+        ]
+      },
+      {
+        "question": "What did Venkat do on CURA?",
+        "answer": "He created a micro frontend application for business unit specific functionality and integrated it into the main CURA CMS platform.",
+        "aliases": [
+          "cura micro frontend",
+          "cms application"
+        ]
+      },
+      {
+        "question": "How did Venkat improve frontend performance at Preqin?",
+        "answer": "He used functional code splitting, reduced event loop delays and introduced caching where needed.",
+        "aliases": [
+          "preqin performance optimization",
+          "code splitting",
+          "event loop caching"
+        ]
+      },
+      {
+        "question": "How did Venkat support teammates at Preqin?",
+        "answer": "He participated in code reviews and helped team members resolve issues.",
+        "aliases": [
+          "preqin code reviews",
+          "preqin mentoring"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Hexagon",
+    "section": "#experience",
+    "linkLabel": "View experience",
+    "items": [
+      {
+        "question": "What did Venkat do at Hexagon?",
+        "answer": "At Hexagon, Venkat built and tested the SEM React and Redux web client, including OAuth 2.0 login, internationalization and search for large data sets.",
+        "aliases": ["hexagon responsibilities", "hcci contributions", "what did he build at hexagon"]
+      },
+      {
+        "question": "When did Venkat work at Hexagon?",
+        "answer": "He worked as a Software Consultant at Hexagon (HCCI) in Hyderabad from July 2017 to December 2018.",
+        "aliases": [
+          "hexagon tenure",
+          "hexagon role",
+          "hcci dates"
+        ]
+      },
+      {
+        "question": "What was SEM at Hexagon?",
+        "answer": "Smart Engineering Manager was a product schema design and administration tool. Venkat worked on its React and Redux web client.",
+        "aliases": [
+          "smart engineering manager",
+          "hexagon product"
+        ]
+      },
+      {
+        "question": "What did Venkat do at the start of SEM?",
+        "answer": "As a core team member, he helped understand requirements and built reusable components, helper libraries, app and router configuration, and test configuration.",
+        "aliases": [
+          "sem architecture",
+          "sem initial development",
+          "hexagon core team"
+        ]
+      },
+      {
+        "question": "How did Venkat implement login at Hexagon?",
+        "answer": "He implemented the SEM login workflow using OAuth 2.0 implicit authentication.",
+        "aliases": [
+          "hexagon oauth",
+          "sem authentication"
+        ]
+      },
+      {
+        "question": "What internationalization work did Venkat do?",
+        "answer": "He implemented application wide internationalization in SEM using react-intl.",
+        "aliases": [
+          "react intl",
+          "i18n localization"
+        ]
+      },
+      {
+        "question": "How did Venkat handle large data in SEM?",
+        "answer": "He built UI components and search and filter mechanisms for large data sets using UxtGrid.",
+        "aliases": [
+          "uxtgrid search",
+          "sem large data"
+        ]
+      },
+      {
+        "question": "What testing did Venkat do at Hexagon?",
+        "answer": "He was responsible for configuration, development, unit testing and integration testing of the SEM web client. He also participated in sprint planning, reviews and retrospectives.",
+        "aliases": [
+          "sem testing",
+          "hexagon agile meetings"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Intergraph",
+    "section": "#experience",
+    "linkLabel": "View experience",
+    "items": [
+      {
+        "question": "What was Venkat's first role?",
+        "answer": "Venkat started at Intergraph Consulting Pvt Ltd as a Senior Software Analyst in July 2011.",
+        "aliases": [
+          "first employer",
+          "intergraph role",
+          "career first job"
+        ]
+      },
+      {
+        "question": "When did Venkat work at Intergraph?",
+        "answer": "He worked at Intergraph Consulting Pvt Ltd in Hyderabad from July 2011 to June 2017.",
+        "aliases": [
+          "intergraph dates",
+          "intergraph tenure"
+        ]
+      },
+      {
+        "question": "What testing tools did Venkat use at Intergraph?",
+        "answer": "He worked on automated functional testing using QTP, CUIT and UIA.",
+        "aliases": [
+          "intergraph automation",
+          "qtp cuit uia",
+          "functional testing background"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Technical skills",
+    "section": "#skills",
+    "linkLabel": "View skills",
+    "items": [
+      {
+        "question": "What are Venkat's main technical skills?",
+        "answer": "His listed skills include JavaScript, TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, OpenSearch, REST APIs and GraphQL, along with AI integration and engineering leadership.",
+        "aliases": [
+          "key skills",
+          "tech stack",
+          "technologies expertise"
+        ]
+      },
+      {
+        "question": "What frontend technologies does Venkat know?",
+        "answer": "His CV lists JavaScript, TypeScript, HTML5, CSS, Tailwind CSS, Next.js, React, Redux and Zustand.",
+        "aliases": [
+          "frontend stack",
+          "react skills",
+          "ui technologies",
+          "experience with react",
+          "react nextjs experience"
+        ]
+      },
+      {
+        "question": "What backend technologies does Venkat know?",
+        "answer": "His CV lists Node.js, Express.js, NestJS, C# and .NET Core, plus REST APIs and GraphQL.",
+        "aliases": [
+          "backend stack",
+          "server technologies",
+          "dotnet skills"
+        ]
+      },
+      {
+        "question": "Which databases and search tools does Venkat know?",
+        "answer": "His CV lists PostgreSQL, OpenSearch and MongoDB, as well as RDBMS coursework.",
+        "aliases": [
+          "database skills",
+          "postgres mongodb",
+          "search engine expertise"
+        ]
+      },
+      {
+        "question": "Which ORMs does Venkat know?",
+        "answer": "He lists Prisma ORM, TypeORM and Entity Framework.",
+        "aliases": [
+          "orm tools",
+          "prisma typeorm"
+        ]
+      },
+      {
+        "question": "What testing tools does Venkat know?",
+        "answer": "His CV lists Jest, React Testing Library, functional testing and automated testing. His earlier work included QTP, CUIT and UIA.",
+        "aliases": [
+          "test frameworks",
+          "quality assurance tools",
+          "automated testing skills"
+        ]
+      },
+      {
+        "question": "What cloud and delivery tools does Venkat use?",
+        "answer": "He lists AWS, CI/CD, GitLab, Bitbucket, GitHub, Jira and Azure DevOps.",
+        "aliases": [
+          "cloud skills",
+          "devops tools",
+          "cicd platforms"
+        ]
+      },
+      {
+        "question": "Does Venkat work with AI?",
+        "answer": "Yes. His CV highlights AI first experiences, Pill Vision's AI pill counting, and agentic development with Claude and GitHub Copilot.",
+        "aliases": [
+          "ai expertise",
+          "machine learning integration",
+          "agentic development"
+        ]
+      },
+      {
+        "question": "What development tools does Venkat use?",
+        "answer": "He lists Cursor, VS Code and Visual Studio, along with Claude and Copilot for AI assisted development.",
+        "aliases": [
+          "ide editor tools",
+          "cursor vscode",
+          "copilot tools"
+        ]
+      },
+      {
+        "question": "Does Venkat work with APIs and integrations?",
+        "answer": "Yes. His work includes REST APIs, GraphQL, third party integrations, Zephr identity APIs and webhooks, and headless WordPress.",
+        "aliases": [
+          "api integration experience",
+          "rest graphql",
+          "webhook integrations"
+        ]
+      },
+      {
+        "question": "Does Venkat know state management?",
+        "answer": "He lists Redux and Zustand, and has used React and Redux for the SEM single page client.",
+        "aliases": [
+          "redux zustand",
+          "frontend state management"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Leadership and delivery",
+    "section": "#experience",
+    "linkLabel": "View experience",
+    "items": [
+      {
+        "question": "Does Venkat manage engineers?",
+        "answer": "Yes. At Provate he leads and mentors a small team of junior reporting engineers.",
+        "aliases": [
+          "team management",
+          "direct reports",
+          "mentoring team"
+        ]
+      },
+      {
+        "question": "How does Venkat mentor others?",
+        "answer": "He mentors junior engineers at Provate, supported teammates through code reviews and issue resolution at Preqin, and delivered technical training at Hexagon.",
+        "aliases": [
+          "mentoring approach",
+          "technical training",
+          "help teammates"
+        ]
+      },
+      {
+        "question": "How does Venkat work with agile teams?",
+        "answer": "He lists Agile and project management skills. At Hexagon he conducted or participated in sprint planning, reviews and retrospectives with stakeholders and the team.",
+        "aliases": [
+          "agile scrum",
+          "sprint planning",
+          "stakeholder collaboration"
+        ]
+      },
+      {
+        "question": "What is Venkat's leadership experience?",
+        "answer": "He was promoted to Lead Software Engineer within three months at Provate and leads a small team delivering full stack pharmacy capabilities.",
+        "aliases": [
+          "engineering leadership",
+          "lead engineer promotion"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Awards",
+    "section": "#awards",
+    "linkLabel": "View awards",
+    "items": [
+      {
+        "question": "What awards has Venkat received?",
+        "answer": "His CV lists Star Performer at Preqin in 2022 and PAT on the Back at Hexagon in 2018.",
+        "aliases": [
+          "recognition awards",
+          "achievements awards list",
+          "what awards has he won"
+        ]
+      },
+      {
+        "question": "Why did Venkat receive Star Performer?",
+        "answer": "He received the Star Performer award in Q2 2022 at Preqin for his contribution to building the Preqin Pro portfolio module.",
+        "aliases": [
+          "star performer award",
+          "preqin recognition"
+        ]
+      },
+      {
+        "question": "Why did Venkat receive PAT on the Back?",
+        "answer": "He received PAT on the Back in Q4 2018 at Hexagon for providing technical training to the team.",
+        "aliases": [
+          "pat on the back award",
+          "hexagon recognition"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Contact",
+    "section": "#contact",
+    "linkLabel": "View contact options",
+    "items": [
+      {
+        "question": "How can I contact Venkat?",
+        "answer": "You can email Venkat at venky_leo31@outlook.com or use the meeting request in the Contact section.",
+        "aliases": [
+          "email address",
+          "reach venkat",
+          "contact details"
+        ]
+      },
+      {
+        "question": "Where can I find Venkat's CV?",
+        "answer": "Use the Download CV button in the portfolio hero or Contact section to get his latest CV.",
+        "aliases": [
+          "download resume",
+          "download cv",
+          "resume pdf"
+        ]
+      },
+      {
+        "question": "How can I schedule a meeting?",
+        "answer": "Use Request a meeting in the Contact section to open a prefilled email. Include your available times and time zone so Venkat can confirm a slot by email.",
+        "aliases": [
+          "meeting request",
+          "book a call",
+          "schedule conversation"
+        ]
+      },
+      {
+        "question": "Where is Venkat on LinkedIn?",
+        "answer": "His LinkedIn profile is https://www.linkedin.com/in/venkat-gupta/.",
+        "aliases": [
+          "linkedin profile",
+          "linkedin link"
+        ]
+      },
+      {
+        "question": "Where is Venkat on GitHub?",
+        "answer": "His GitHub profile is https://github.com/VenkatGupta31.",
+        "aliases": [
+          "github profile",
+          "github link",
+          "code repository"
+        ]
+      }
+    ]
+  }
+]

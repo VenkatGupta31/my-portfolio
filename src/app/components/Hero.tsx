@@ -1,65 +1,50 @@
-import { FiMail, FiPhone, FiMapPin, FiLinkedin, FiGithub, FiArrowDown } from 'react-icons/fi'
-import Section from './ui/Section'
+import { FiArrowDown, FiArrowRight, FiDownload, FiGithub, FiLinkedin, FiMapPin } from 'react-icons/fi'
+import EngineeringIllustration from './EngineeringIllustration'
 
 export default function Hero() {
   return (
-    <Section id="hero" className="pt-28 pb-16 md:pt-32 md:pb-20 min-h-screen flex items-center">
-      <div className="max-w-4xl mx-auto text-center px-4">
-        <div className="animate-slide-up">
-          <div className="inline-block mb-4 md:mb-6">
-            <span className="bg-primary-100 dark:bg-primary-900/30 text-primary-800 dark:text-primary-200 px-3 py-1 md:px-4 md:py-2 rounded-full text-sm md:text-base font-medium">
-              Lead Software Engineer | AI
-            </span>
-          </div>
-          
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 md:mb-6 text-gray-900 dark:text-white leading-tight">
-            Venkat <span className="gradient-text block sm:inline">Gupta</span>
-          </h1>
-          
-          <p className="text-lg sm:text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-6 md:mb-8 leading-relaxed">
-            I build AI-first digital experiences that make complex problems feel simple, backed by <span className="text-primary-600 dark:text-primary-400 font-semibold">15+ years</span> of full-stack engineering
-          </p>
-          
-          <div className="flex flex-col sm:flex-row justify-center items-center gap-3 sm:gap-6 mb-6 md:mb-8 text-gray-700 dark:text-gray-300 text-sm sm:text-base">
-            <a href="mailto:venky_leo31@outlook.com" className="flex items-center gap-2 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">
-              <FiMail className="w-4 h-4 sm:w-5 sm:h-5" /> venky_leo31@outlook.com
-            </a>
-            <a href="tel:+919000185868" className="flex items-center gap-2 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">
-              <FiPhone className="w-4 h-4 sm:w-5 sm:h-5" /> +91 90001 85868
-            </a>
-            <div className="flex items-center gap-2">
-              <FiMapPin className="w-4 h-4 sm:w-5 sm:h-5" /> Hyderabad, India
+    <section id="hero" className="relative overflow-hidden pt-32 pb-20 lg:pt-36 lg:pb-24">
+      <div className="hero-glow" aria-hidden="true" />
+      <div className="container-custom relative">
+        <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-14">
+          <div className="animate-slide-up">
+            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-primary-200 bg-primary-50 px-4 py-2 text-sm font-semibold text-primary-800 dark:border-primary-800 dark:bg-primary-900/30 dark:text-primary-200">
+              <span className="h-2 w-2 rounded-full bg-primary-500" aria-hidden="true" />
+              Lead Software Engineer
+            </div>
+            <h1 className="mb-5 text-5xl font-bold leading-tight tracking-tight text-gray-900 dark:text-white sm:text-6xl xl:text-7xl">
+              Venkat <span className="gradient-text">Gupta</span>
+            </h1>
+            <p className="mb-5 text-xl font-semibold leading-snug text-gray-800 dark:text-gray-100 sm:text-2xl">
+              AI, scalable architecture and engineering leadership.
+            </p>
+            <p className="mb-7 max-w-xl text-base leading-relaxed text-gray-600 dark:text-gray-300 sm:text-lg">
+              I build intelligent software that makes complex problems feel simple, backed by 15+ years of full stack engineering.
+            </p>
+            <div className="mb-7 flex flex-wrap gap-3">
+              <a href="#projects" className="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-5 py-3 font-semibold text-white transition-colors hover:bg-primary-700">
+                Explore my work <FiArrowRight aria-hidden="true" />
+              </a>
+              <a href="/Gundla-Venkateshwarlu-Lead-Software-Engineer-CV.pdf" download className="inline-flex items-center gap-2 rounded-lg border border-gray-300 bg-white/70 px-5 py-3 font-semibold text-gray-800 transition-colors hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-900/70 dark:text-gray-100 dark:hover:bg-gray-800">
+                <FiDownload aria-hidden="true" /> Download CV
+              </a>
+            </div>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-3 text-sm text-gray-600 dark:text-gray-300">
+              <span className="inline-flex items-center gap-1.5"><FiMapPin aria-hidden="true" /> Hyderabad, India</span>
+              <a href="https://www.linkedin.com/in/venkat-gupta/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-primary-600">
+                <FiLinkedin aria-hidden="true" /> LinkedIn
+              </a>
+              <a href="https://github.com/VenkatGupta31" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-primary-600">
+                <FiGithub aria-hidden="true" /> GitHub
+              </a>
             </div>
           </div>
-
-          <div className="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 mb-8 md:mb-12">
-            <a
-              href="https://www.linkedin.com/in/venkat-gupta/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-primary-600 hover:bg-primary-700 text-white px-6 py-3 sm:px-8 sm:py-3 rounded-lg font-medium transition-all duration-200 flex items-center justify-center gap-2 shadow-lg hover:shadow-xl transform hover:-translate-y-1 text-sm sm:text-base"
-            >
-              <FiLinkedin className="w-4 h-4 sm:w-5 sm:h-5" /> LinkedIn
-            </a>
-            <a
-              href="https://github.com/VenkatGupta31"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-gray-900 dark:bg-gray-100 dark:text-gray-900 text-white hover:bg-gray-800 dark:hover:bg-gray-200 px-6 py-3 sm:px-8 sm:py-3 rounded-lg font-medium transition-all duration-200 flex items-center justify-center gap-2 shadow-lg hover:shadow-xl transform hover:-translate-y-1 text-sm sm:text-base"
-            >
-              <FiGithub className="w-4 h-4 sm:w-5 sm:h-5" /> GitHub
-            </a>
-          </div>
-
-          <a
-            href="#about"
-            className="inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors animate-bounce text-sm"
-          >
-            <FiArrowDown className="w-4 h-4" />
-            <span className="font-medium">Explore More</span>
-          </a>
+          <EngineeringIllustration />
         </div>
+        <a href="#about" className="mt-12 inline-flex items-center gap-2 text-sm text-gray-600 hover:text-primary-600 dark:text-gray-400">
+          <FiArrowDown aria-hidden="true" /> More about me
+        </a>
       </div>
-    </Section>
+    </section>
   )
 }

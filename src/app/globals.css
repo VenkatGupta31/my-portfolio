@@ -74,3 +74,107 @@ body {
 .animate-slide-up {
   animation: slideUp 0.6s ease-out;
 }
+
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+.hero-glow {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 82% 28%, rgb(14 165 233 / 13%), transparent 48%);
+}
+
+.engineering-illustration {
+  overflow: hidden;
+  border: 1px solid #35516a;
+  border-radius: 1.25rem;
+  background: linear-gradient(145deg, #102438, #0b1928);
+  box-shadow: 0 22px 55px rgb(15 50 75 / 22%);
+}
+
+.illustration-bar,
+.illustration-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.2rem;
+  color: #a6c1d5;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+}
+
+.illustration-bar {
+  border-bottom: 1px solid #30465a;
+}
+
+.illustration-dots {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.illustration-dots i,
+.illustration-caption i {
+  display: block;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #38bdf8;
+}
+
+.illustration-dots i:first-child { background: #f59e0b; }
+.illustration-dots i:nth-child(2) { background: #60a5fa; }
+
+.illustration-caption {
+  border-top: 1px solid #30465a;
+}
+
+.illustration-caption span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.illustration-caption i { background: #34d399; }
+
+.architecture-pulses {
+  animation: flow 4s linear infinite;
+}
+
+@keyframes flow {
+  to { stroke-dashoffset: -72; }
+}
+
+.project-art {
+  display: grid;
+  place-items: center;
+  position: relative;
+  height: 8rem;
+  overflow: hidden;
+  background-image: radial-gradient(currentColor 1px, transparent 1px);
+  background-size: 15px 15px;
+}
+
+.project-art-vision { color: #38bdf8; background-color: #102b46; }
+.project-art-platform { color: #a78bfa; background-color: #292044; }
+.project-art-network { color: #2dd4bf; background-color: #123c3d; }
+
+.project-art-icon {
+  display: grid;
+  place-items: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  border: 1px solid currentColor;
+  border-radius: 1rem;
+  background: #152638;
+  box-shadow: 0 0 0 8px rgb(255 255 255 / 5%), 0 8px 22px rgb(0 0 0 / 20%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .architecture-pulses,
+  .animate-slide-up,
+  .animate-fade-in,
+  .animate-bounce { animation: none; }
+}

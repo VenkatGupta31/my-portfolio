@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react'
 import { FiMenu, FiX } from 'react-icons/fi'
 import ThemeToggle from './ui/ThemeToggle'
+import ScrollProgress from './ui/ScrollProgress'
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -17,6 +18,7 @@ export default function Header() {
   }, [])
 
   const navItems = [
+    { href: '#projects', label: 'Projects' },
     { href: '#about', label: 'About' },
     { href: '#skills', label: 'Skills' },
     { href: '#experience', label: 'Experience' },
@@ -31,6 +33,7 @@ export default function Header() {
         ? 'glass-effect shadow-lg backdrop-blur-md' 
         : 'bg-transparent'
     }`}>
+      <ScrollProgress />
       <nav className="container-custom py-4">
         <div className="flex justify-between items-center">
           <a 
